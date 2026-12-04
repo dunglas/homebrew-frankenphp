@@ -8,8 +8,9 @@ class Frankenphp < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/dunglas/frankenphp"
-    sha256 cellar: :any, arm64_sequoia: "d1dcd7274aa001a89af14bc5fb42a021d9378424cfd6606c0492431d9de1db74"
-    sha256 cellar: :any, x86_64_linux:  "b91d042f20a0faacf6afb40b15a9ec2a79e4cf6aaa0d59da58954e8f50996eb7"
+    manifest_sha256 "34636174e1a112ec098a7466fa54c7b3f586dd5e23ba6780718dc84fcf65c4c5"
+    sha256 cellar: :any, arm64_sequoia: "d0b4ecd6305b08db676614869f901cc9497ca99a35be31bed3c1dc20c511587e"
+    sha256 cellar: :any, x86_64_linux:  "fc9d2f36e84aced8b7db44b78f4673360754feab54ba5393ebd4d6d28014aca1"
   end
 
   depends_on "go" => :build
