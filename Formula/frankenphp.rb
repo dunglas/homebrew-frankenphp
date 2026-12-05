@@ -4,6 +4,7 @@ class Frankenphp < Formula
   url "https://github.com/php/frankenphp/archive/refs/tags/v1.14.1.tar.gz"
   sha256 "3d4db2de73c2e81522cbf1123a8ad3fa9dff3b591de0b1345572944cd5e61c6b"
   license "MIT"
+  revision 1
   head "https://github.com/dunglas/frankenphp.git", branch: "main"
 
   bottle do
@@ -55,7 +56,7 @@ class Frankenphp < Formula
     ]
 
     cd "caddy/frankenphp" do
-      system "go", "build", *std_go_args(ldflags:, tags:), "main.go"
+      system "go", "build", *std_go_args(ldflags:, tags:), "."
     end
   end
 
@@ -83,6 +84,7 @@ class Frankenphp < Formula
       }
 
       http://127.0.0.1:#{port2} {
+        encode br
         respond "Hello, FrankenPHP!"
       }
     EOS
