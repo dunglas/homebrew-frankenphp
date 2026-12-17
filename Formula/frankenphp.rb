@@ -4,7 +4,6 @@ class Frankenphp < Formula
   url "https://github.com/php/frankenphp/archive/refs/tags/v1.14.1.tar.gz"
   sha256 "3d4db2de73c2e81522cbf1123a8ad3fa9dff3b591de0b1345572944cd5e61c6b"
   license "MIT"
-  revision 1
   head "https://github.com/dunglas/frankenphp.git", branch: "main"
 
   bottle do
