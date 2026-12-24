@@ -1,8 +1,8 @@
 class Frankenphp < Formula
   desc "Modern PHP app server"
   homepage "https://frankenphp.dev"
-  url "https://github.com/php/frankenphp/archive/refs/tags/v1.14.2.tar.gz"
-  sha256 "c0498ba4f2f7a039c0919f08a782a13d8770871a079b5d32b166296a921a9704"
+  url "https://github.com/php/frankenphp/archive/refs/tags/v1.14.3.tar.gz"
+  sha256 "efc44948ef66ad6b961a2e7c4ec6332d25c4dc04c0bda608aa423fe72b9d1f9f"
   license "MIT"
   head "https://github.com/dunglas/frankenphp.git", branch: "main"
 
